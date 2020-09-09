@@ -15,9 +15,19 @@ VLAN  | VLAN_NAME  | Hosts Needed |  Network |  Netmask |  Router Address
 
 210  |  FSWireless  |  650  |  10.23.8.0/22  |  255.255.252.0  |  10.23.8.1
 
-To start to configure routing on core switch use command ip routing:
+To configure anything on the switch use #config t
 
-#configure terminal
+To create Vlans on switch:
+
+#vlan 100 name FacStaff
+
+To assign vlan to switch port
+
+#interface FastEthernet0/4
+
+#switchport access vlan 100
+
+To start to configure routing on core switch use command ip routing:
 
 #ip routing
 
