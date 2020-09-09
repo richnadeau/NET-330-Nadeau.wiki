@@ -15,7 +15,7 @@ VLAN  | VLAN_NAME  | Hosts Needed |  Network |  Netmask |  Router Address
 
 210  |  FSWireless  |  650  |  10.23.8.0/22  |  255.255.252.0  |  10.23.8.1
 
-To configure anything on the switch use #config t
+To configure anything on the switch use #enable and then #config t
 
 To create Vlans on switch:
 
@@ -24,6 +24,12 @@ To create Vlans on switch:
 To assign vlan to switch port
 
 #interface FastEthernet0/4
+
+#switchport access vlan 100
+
+TIP: to do a range of ports you can type in like this to save time:
+
+#interface range FastEthernet 0/4-12
 
 #switchport access vlan 100
 
