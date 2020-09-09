@@ -15,11 +15,11 @@ VLAN  | VLAN_NAME  | Hosts Needed |  Network |  Netmask |  Router Address
 
 210  |  FSWireless  |  650  |  10.23.8.0/22  |  255.255.252.0  |  10.23.8.1
 
-To start to configure routing on core switch use command ip route:
+To start to configure routing on core switch use command ip routing:
 
 #configure terminal
 
-#ip route 10.23.12.0 255.255.255.0 0.0.0.0
+#ip routing
 
 To start configuring core switches for routing with VLANS type this in CLI: 
 
@@ -28,5 +28,7 @@ To start configuring core switches for routing with VLANS type this in CLI:
 #interface vlan 100
 
 #ip address 10.23.12.1 255.255.255.0
+
+and Repeat with all your VLANs
 
 
