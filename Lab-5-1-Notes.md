@@ -13,3 +13,7 @@ Defining Inside and Outside NAT interfaces:
 #ip nat outside
 
 #exit
+
+Setting up the Static NAT rule
+
+#ip nat inside source static [inside IP] [outside IP]
