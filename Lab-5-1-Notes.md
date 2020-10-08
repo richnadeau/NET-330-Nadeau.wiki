@@ -2,14 +2,14 @@ Configuring Static NAT
 
 Defining Inside and Outside NAT interfaces:
 
-# interface fastEthernet 0/0
+#interface fastEthernet 0/0
 
-# ip nat inside
+#ip nat inside
 
-# exit
+#exit
 
-# interface serial 0/0/0
+#interface serial 0/0/0
 
-# ip nat outside
+#ip nat outside
 
-# exit
+#exit
