@@ -1,6 +1,6 @@
 To configure BGP, follow these steps. (Assuming everything up to BGP routing is completed in the lab as it was review)
 
-# enable
+#enable
 
 #config t
 
