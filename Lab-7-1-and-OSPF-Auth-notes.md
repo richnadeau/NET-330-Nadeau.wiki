@@ -8,7 +8,7 @@ How to Configure OSPF on routers (CLI). This is assuming that all your individua
 
 When configuring the OSPF instance number, make sure to insert all connected networks so that it can share the tables for all the networks that are directly connected to that router.
 
-# network [network address of directly connected network] [subnet mask for network address] area 0
+#network [network address of directly connected network] [subnet mask for network address] area 0
 
 Repeat this for all directly connected networks.
 
